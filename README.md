@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+My name is julien and i'm 19 years old.
+
 <!--
 **JOUBE-CIEL/JOUBE-CIEL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
